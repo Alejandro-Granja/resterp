@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (MUY IMPORTANTE)
+.env
+
+# Archivos de build (frontend)
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Coverage (testing)
+coverage/
+
+# Archivos temporales
+.tmp/
+.cache
